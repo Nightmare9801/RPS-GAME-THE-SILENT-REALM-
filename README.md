@@ -32,7 +32,7 @@ Most Rock-Paper-Scissors bots just pick moves at random. The Silent Realm does t
 
 ### How to Run It
 
-Clone this repository to your machine:
+1. Clone this repository to your machine:
 
 ```bash: git clone https://github.com/bluekyro/RPS-GAME-THE-SILENT-REALM-.git```
 
