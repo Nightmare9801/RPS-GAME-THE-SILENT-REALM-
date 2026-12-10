@@ -39,4 +39,3 @@ bash: git clone https://github.com/bluekyro/RPS-GAME-THE-SILENT-REALM-.git
 Use code with caution.
 
 2. Navigate into the project folder, compile the Java files, and run the main class.
-3. you can also download the full game version from drive: https://drive.google.com/drive/folders/10uFT2ENqFP9cUe0tQ_zwmUWz3MvN-IFx?usp=sharing   ; don't not consider it out of the GNU licence it fall under it ~kyro
