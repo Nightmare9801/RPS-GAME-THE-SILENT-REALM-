@@ -9,9 +9,13 @@ Most Rock-Paper-Scissors bots just pick moves at random. The Silent Realm does t
 What’s Inside
 
 • Pure Java UI: Built from scratch using standard javax.swing components (JFrame, JButton, JLabel, JPanel), so you don't need any third-party UI libraries to run it.
+
 • Pattern-Learning AI: Uses a 2nd-Order Markov Chain to track sequences of two consecutive moves (Move[n-2], Move[n-1] -> Move[n]) and spot predictable human habits.
+
 • Live Score & Match Tracking: Keeps an instant running tally of wins, losses, round results, and your move history.
+
 • Lightweight & Portable: Runs smoothly on any machine that has a standard Java Runtime Environment (JRE) installed.
+
 
 How the AI Thinks
 
