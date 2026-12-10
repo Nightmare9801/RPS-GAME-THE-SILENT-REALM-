@@ -35,7 +35,7 @@ How to Run It
 
 1. Clone this repository to your machine:
 
-git clone https://github.com/bluekyro/RPS-GAME-THE-SILENT-REALM-.git
+bash: git clone https://github.com/bluekyro/RPS-GAME-THE-SILENT-REALM-.git
 Use code with caution.
 
 2. Navigate into the project folder, compile the Java files, and run the main class.
